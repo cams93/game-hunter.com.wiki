@@ -1,5 +1,5 @@
 
-### **.center[Idea del proyecto Game Hunter]**
+### **Idea del proyecto Game Hunter**
 
 Aplicación web para un catálogo de videojuegos en la cual podremos ordenar juegos por categoría, nombre, genero, compañía, fecha de lanzamiento, así también como realizar queries de búsqueda, la aplicación está pensada en usar una API para hacer request a un servidor que contiene una base de datos de videojuegos. Por el momento está pensado en usar la API de Steam pero esto podría cambiar debido a las limitaciones que nos ofrece la red del ITESM ya que los puertos que utiliza se encuentran bloqueados y como segunda opción usaríamos una API de Giant Bomb. 
 
@@ -33,5 +33,6 @@ MongoDB – base de datos no relacional usada para guardar documentos en formato
 **Temas para la clase**
 
 RESTful Services
+
 Motion UI
 
